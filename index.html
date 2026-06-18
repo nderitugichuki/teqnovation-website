@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Teqnovation Softwares builds custom AI systems, OCR pipelines, business automation, and management software for companies that want to operate smarter."/>
+<meta name="author" content="Teqnovation Softwares"/>
+<meta name="robots" content="index, follow"/>
+<meta name="theme-color" content="#06080f"/>
+<meta property="og:title" content="Teqnovation Softwares | AI Systems, Automation & Software"/>
+<meta property="og:description" content="We build AI systems, automation tools, OCR pipelines, and management software that replace manual work for growing businesses."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://teqnovation.co.ke/"/>
+<meta property="og:site_name" content="Teqnovation Softwares"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Teqnovation Softwares | AI Systems, Automation & Software"/>
+<meta name="twitter:description" content="AI systems, automation tools, OCR pipelines, and business software for teams that want to work smarter."/>
+<link rel="canonical" href="https://teqnovation.co.ke/"/>
+<link rel="icon" type="image/png" href="assets/teqnovation-logo.png"/>
+<link rel="apple-touch-icon" href="assets/teqnovation-logo.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<title>Teqnovation Softwares | AI Systems · Automation · Software</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://teqnovation.co.ke/#organization",
+      "name": "Teqnovation Softwares",
+      "url": "https://teqnovation.co.ke/",
+      "logo": "https://teqnovation.co.ke/assets/teqnovation-logo.png",
+      "email": "hello@teqnovation.co.ke",
+      "telephone": "+254795567736",
+      "description": "Teqnovation Softwares builds SaaS platforms, AI systems, automation tools, OCR pipelines, and business management software."
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://teqnovation.co.ke/#service",
+      "name": "Teqnovation Softwares",
+      "url": "https://teqnovation.co.ke/",
+      "areaServed": "Worldwide",
+      "serviceType": ["SaaS product development", "AI automation", "Business software development", "OCR systems", "Chatbot development"],
+      "provider": {"@id": "https://teqnovation.co.ke/#organization"}
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://teqnovation.co.ke/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can Teqnovation build a custom SaaS platform for my business?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Teqnovation designs and builds SaaS platforms, dashboards, billing systems, portals, and workflow tools around a business's actual operations."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can Teqnovation add AI automation to an existing process?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Teqnovation can automate customer support, lead qualification, OCR and data extraction, reports, repetitive admin tasks, and integrations between existing tools."}
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can a project go live?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Small automations and focused tools can move in days. Larger SaaS or management systems usually use phased delivery, starting with a clear MVP."}
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after I send an enquiry?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Teqnovation reviews the problem, asks qualifying questions, and recommends the best path: a simple automation, a custom web system, a SaaS build, or an AI assistant."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --bg:#06080f;
+  --bg2:#080c16;
+  --s1:#0b1020;
+  --s2:#0e1428;
+  --cyan:#00d4b8;
+  --blue:#0088ee;
+  --cyan-dim:rgba(0,212,184,.12);
+  --blue-dim:rgba(0,136,238,.08);
+  --border:rgba(0,212,184,.08);
+  --border2:rgba(0,212,184,.14);
+  --text:#cce0ec;
+  --text2:#7a9aaa;
+  --text3:#3d5a68;
+  --white:#eef6fc;
+  --grad:linear-gradient(135deg,#00d4b8,#0088ee);
+  --grad2:linear-gradient(90deg,#00d4b8,#0088ee);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Syne',sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+/* grain overlay */
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");pointer-events:none;z-index:9997;opacity:.4}
+::-webkit-scrollbar{width:2px}::-webkit-scrollbar-thumb{background:var(--cyan)}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:500;display:flex;align-items:center;justify-content:space-between;padding:0 52px;height:74px;background:rgba(6,8,15,.75);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--border);transition:background .3s}
+nav.scrolled{background:rgba(6,8,15,.92)}
+.nav-logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.nav-logo img{width:56px;height:56px;display:block;object-fit:contain;filter:drop-shadow(0 0 10px rgba(0,212,184,.2));opacity:.96}
+.nav-wordmark{line-height:1}
+.nav-wordmark b{display:block;font-family:'JetBrains Mono',monospace;font-size:18px;font-weight:700;letter-spacing:1.8px;background:var(--grad2);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-wordmark .brand-rule{display:block;width:138px;height:1px;background:var(--grad2);margin:6px 0 5px;box-shadow:0 0 14px rgba(0,212,184,.16)}
+.nav-wordmark small{display:block;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:500;letter-spacing:3.8px;color:#9fc7d7}
+.nav-links{display:flex;gap:34px;list-style:none}
+.nav-links a{font-size:13px;font-weight:500;color:var(--text2);text-decoration:none;letter-spacing:.3px;transition:color .2s}
+.nav-links a:hover{color:var(--white)}
+.nav-r{display:flex;align-items:center;gap:14px}
+.nav-avail{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:1.5px;color:var(--text3);display:flex;align-items:center;gap:6px}
+.nav-avail::before{content:'';width:5px;height:5px;background:#22c55e;border-radius:50%;animation:blink 2.5s infinite}
+@keyframes blink{0%,100%{opacity:1}60%{opacity:.2}}
+.btn-nav{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;padding:9px 22px;background:var(--grad2);color:var(--bg);font-weight:700;text-decoration:none;text-transform:uppercase;transition:opacity .2s,transform .15s}
+.btn-nav:hover{opacity:.85;transform:translateY(-1px)}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.ham span{display:block;width:20px;height:1.5px;background:var(--cyan);transition:all .3s;transform-origin:center}
+.ham.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.ham.open span:nth-child(2){opacity:0}
+.ham.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.mob-menu{position:fixed;inset:0;z-index:490;background:rgba(6,8,15,.97);backdrop-filter:blur(24px);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:translateX(100%);transition:transform .4s cubic-bezier(.77,0,.175,1)}
+.mob-menu.open{transform:none}
+.mob-menu ul{list-style:none;text-align:center;margin-bottom:44px}
+.mob-menu ul li a{display:block;font-size:26px;font-weight:700;color:var(--white);text-decoration:none;padding:16px 48px;transition:color .2s;letter-spacing:.5px}
+.mob-menu ul li a:hover{color:var(--cyan)}
+.mob-cta{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;padding:14px 40px;background:var(--grad2);color:var(--bg);font-weight:700;text-decoration:none;text-transform:uppercase}
+
+/* ── HERO ── */
+#hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:128px 52px 100px}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.h-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,212,184,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,184,.018) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse 70% 70% at 50% 40%,black,transparent)}
+.h-orb{position:absolute;border-radius:50%;pointer-events:none;filter:blur(100px)}
+.h-orb1{width:700px;height:700px;background:radial-gradient(circle,rgba(0,212,184,.055),transparent 70%);top:-20%;left:-15%}
+.h-orb2{width:600px;height:600px;background:radial-gradient(circle,rgba(0,136,238,.045),transparent 70%);bottom:-15%;right:-10%}
+.hero-inner{position:relative;z-index:2;max-width:820px;text-align:center}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:2.5px;color:var(--cyan);text-transform:uppercase;margin-bottom:36px;opacity:0;animation:up .7s .1s forwards}
+.hero-eyebrow span{width:28px;height:1px;background:var(--cyan)}
+h1.hero-title{font-size:clamp(38px,6vw,76px);font-weight:800;line-height:1.06;color:var(--white);letter-spacing:-1.5px;margin-bottom:28px;opacity:0;animation:up .7s .25s forwards}
+h1.hero-title em{font-style:normal;background:var(--grad2);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-body{font-size:clamp(15px,1.8vw,18px);color:var(--text2);max-width:560px;margin:0 auto 48px;line-height:1.8;font-weight:400;opacity:0;animation:up .7s .4s forwards}
+.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;opacity:0;animation:up .7s .55s forwards}
+.btn-p{padding:14px 32px;background:var(--grad2);color:var(--bg);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;font-weight:700;text-decoration:none;text-transform:uppercase;transition:transform .2s,box-shadow .2s;box-shadow:0 0 32px rgba(0,212,184,.18)}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 0 52px rgba(0,212,184,.3)}
+.btn-s{padding:14px 32px;border:1px solid rgba(0,212,184,.2);color:var(--text);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;text-decoration:none;text-transform:uppercase;transition:all .2s}
+.btn-s:hover{border-color:var(--cyan);color:var(--cyan);background:rgba(0,212,184,.04)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border:1px solid var(--border);opacity:0;animation:up .7s .7s forwards}
+.stat{padding:28px 16px;text-align:center;border-right:1px solid var(--border);background:rgba(0,212,184,.015)}
+.stat:last-child{border-right:none}
+.stat-n{font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:700;background:var(--grad2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;display:block;line-height:1}
+.stat-l{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1.5px;color:var(--text3);text-transform:uppercase;margin-top:8px;display:block}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+/* ── TICKER ── */
+.ticker{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:11px 0;background:rgba(0,212,184,.015)}
+.ticker-track{display:flex;animation:tick 30s linear infinite;white-space:nowrap}
+.tick-item{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:2.5px;color:var(--text3);text-transform:uppercase;padding:0 36px;flex-shrink:0}
+.tick-dot{color:var(--cyan);margin-right:36px}
+@keyframes tick{0%{transform:none}100%{transform:translateX(-50%)}}
+
+/* ── SHARED ── */
+section{padding:120px 52px}
+.sec-pre{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:4px;color:var(--cyan);text-transform:uppercase;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.sec-pre::before{content:'';width:18px;height:1px;background:var(--cyan)}
+h2.sec-h{font-size:clamp(26px,3.8vw,44px);font-weight:800;color:var(--white);line-height:1.1;margin-bottom:16px;letter-spacing:-.5px}
+h2.sec-h .hl{background:var(--grad2);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sec-p{font-size:15.5px;color:var(--text2);line-height:1.75;max-width:480px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s,transform .65s}
+.reveal.on{opacity:1;transform:none}
+
+/* ── SERVICES ── */
+#services{background:var(--bg2)}
+.svc-top{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:28px;margin-bottom:56px}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border)}
+.svc{background:var(--bg2);padding:48px 40px;position:relative;overflow:hidden;border:1px solid transparent;transition:border-color .3s,background .3s,transform .25s}
+.svc::after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:var(--grad2);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.svc:hover{border-color:rgba(0,212,184,.1);background:var(--s1);transform:translateY(-3px)}
+.svc:hover::after{transform:scaleX(1)}
+.svc-n{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:3px;color:var(--border2);position:absolute;top:20px;right:22px;transition:color .3s}
+.svc:hover .svc-n{color:var(--cyan)}
+.svc-ico{width:44px;height:44px;margin-bottom:24px;color:var(--cyan)}
+.svc-ico svg{width:100%;height:100%}
+.svc-title{font-size:18px;font-weight:700;color:var(--white);margin-bottom:10px}
+.svc-desc{font-size:14px;color:var(--text2);line-height:1.72;margin-bottom:22px}
+.svc-list{list-style:none;display:flex;flex-direction:column;gap:7px}
+.svc-list li{font-size:13px;color:var(--text3);display:flex;align-items:center;gap:8px}
+.svc-list li::before{content:'';width:4px;height:4px;background:var(--cyan);border-radius:50%;flex-shrink:0}
+
+/* ── CASES ── */
+#cases{background:var(--bg)}
+.cases-hd{margin-bottom:64px}
+.cases-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--border)}
+.case{background:var(--bg);padding:0;border:1px solid transparent;transition:border-color .3s;overflow:hidden}
+.case:hover{border-color:rgba(0,212,184,.12)}
+.case-diagram{background:var(--s1);border-bottom:1px solid var(--border);padding:32px 28px}
+.flow{display:flex;flex-direction:column;align-items:center;gap:0}
+.flow-node{display:flex;align-items:center;gap:10px;padding:9px 18px;border:1px solid var(--border);background:var(--bg);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.3px;color:var(--text2);width:100%;max-width:230px;transition:border-color .3s,color .3s;position:relative;z-index:1}
+.flow-node.top{border-color:rgba(0,212,184,.25);color:var(--cyan)}
+.case:hover .flow-node{border-color:rgba(0,212,184,.12)}
+.case:hover .flow-node.top{border-color:rgba(0,212,184,.4)}
+.flow-arrow{font-family:'JetBrains Mono',monospace;color:rgba(0,212,184,.25);font-size:13px;padding:2px 0;line-height:1}
+.flow-ico{font-size:13px}
+.case-body{padding:36px 36px 40px}
+.case-title{font-size:19px;font-weight:700;color:var(--white);margin-bottom:8px}
+.case-problem{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--text3);text-transform:uppercase;margin-bottom:10px}
+.case-desc{font-size:14px;color:var(--text2);line-height:1.72;margin-bottom:24px}
+.case-metrics{display:flex;gap:20px;padding-top:20px;border-top:1px solid var(--border)}
+.metric{text-align:center}
+.metric-n{font-family:'JetBrains Mono',monospace;font-size:17px;font-weight:700;color:var(--cyan);display:block;line-height:1}
+.metric-l{font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:1px;color:var(--text3);text-transform:uppercase;margin-top:5px}
+
+/* ── PROCESS ── */
+#process{background:var(--bg2)}
+.proc-hd{text-align:center;margin-bottom:72px}
+.proc-hd .sec-pre{justify-content:center}
+.proc-flow{display:grid;grid-template-columns:repeat(5,1fr);position:relative;gap:0}
+.proc-line{position:absolute;top:34px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,rgba(0,212,184,.2),rgba(0,136,238,.2),transparent);z-index:0}
+.proc-step{text-align:center;padding:0 12px;position:relative;z-index:1}
+.proc-dot{width:68px;height:68px;border-radius:50%;border:1px solid rgba(0,212,184,.18);background:var(--bg2);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;transition:border-color .3s,box-shadow .3s;cursor:default}
+.proc-step:hover .proc-dot{border-color:var(--cyan);box-shadow:0 0 24px rgba(0,212,184,.15)}
+.proc-num{font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:700;color:var(--cyan)}
+.proc-title{font-size:13.5px;font-weight:700;color:var(--white);margin-bottom:8px;letter-spacing:.2px}
+.proc-desc{font-size:12px;color:var(--text3);line-height:1.6}
+
+/* ── WHY ── */
+#why{background:var(--bg)}
+.why-inner{max-width:760px;margin:0 auto}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:48px;background:var(--border)}
+.why-item{background:var(--bg);padding:28px 28px;display:flex;gap:18px;align-items:flex-start;border:1px solid transparent;transition:border-color .3s,background .3s}
+.why-item:hover{border-color:var(--border2);background:var(--s1)}
+.why-check{width:32px;height:32px;border:1px solid rgba(0,212,184,.2);display:flex;align-items:center;justify-content:center;color:var(--cyan);flex-shrink:0;transition:border-color .3s,box-shadow .3s}
+.why-item:hover .why-check{border-color:var(--cyan);box-shadow:0 0 16px rgba(0,212,184,.12)}
+.why-h{font-size:14.5px;font-weight:700;color:var(--white);margin-bottom:5px}
+.why-p{font-size:13px;color:var(--text2);line-height:1.65}
+
+/* ── TESTIMONIALS ── */
+#testi{background:var(--bg2)}
+.testi-hd{text-align:center;margin-bottom:60px}
+.testi-hd .sec-pre{justify-content:center}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--border)}
+.testi-card{background:var(--bg2);padding:36px 32px;border:1px solid transparent;transition:background .3s,border-color .3s}
+.testi-card:hover{background:var(--s1);border-color:rgba(0,212,184,.08)}
+.testi-stars{color:var(--cyan);font-size:11px;letter-spacing:2px;margin-bottom:18px}
+.testi-quote{font-size:14.5px;color:var(--text);line-height:1.75;margin-bottom:24px;font-style:italic}
+.testi-divider{height:1px;background:var(--border);margin-bottom:20px}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-av{width:38px;height:38px;border-radius:50%;background:var(--grad2);display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;color:var(--bg);flex-shrink:0}
+.testi-name{font-size:13.5px;font-weight:700;color:var(--white)}
+.testi-role{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1px;color:var(--text3);margin-top:2px}
+
+/* ── FAQ ── */
+#faq{background:var(--bg2)}
+.faq-top{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-bottom:42px}
+.faq-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border)}
+.faq-item{background:var(--bg2);padding:30px 28px;border:1px solid transparent;transition:border-color .25s,background .25s}
+.faq-item:hover{border-color:rgba(0,212,184,.12);background:var(--s1)}
+.faq-item h3{font-size:16px;color:var(--white);margin-bottom:10px;line-height:1.35}
+.faq-item p{font-size:14px;color:var(--text2);line-height:1.75}
+.faq-cta{margin-top:34px;display:flex;gap:12px;flex-wrap:wrap}
+
+/* ── CONTACT ── */
+#contact{background:var(--bg)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:80px;align-items:start}
+.contact-left{padding-top:4px}
+.contact-left .sec-p{margin-bottom:36px}
+.c-card{background:var(--s1);border:1px solid var(--border);padding:22px 24px;display:flex;gap:14px;align-items:flex-start;margin-bottom:10px;transition:border-color .3s}
+.c-card:hover{border-color:var(--border2)}
+.c-ico{color:var(--cyan);flex-shrink:0;margin-top:1px}
+.c-card h4{font-size:13px;font-weight:700;color:var(--white);margin-bottom:4px}
+.c-card p,.c-card a{font-size:13px;color:var(--text2)}
+.c-card a{color:var(--cyan);text-decoration:none}
+.form-box{background:var(--s1);border:1px solid var(--border);padding:48px}
+.form-box h3{font-size:21px;font-weight:800;color:var(--white);margin-bottom:6px}
+.form-box>p{font-size:14px;color:var(--text2);margin-bottom:32px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fg{margin-bottom:18px}
+.fg label{display:block;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--text3);text-transform:uppercase;margin-bottom:8px}
+.fg input,.fg select,.fg textarea{width:100%;background:var(--bg);border:1px solid var(--border);color:var(--text);font-family:'Syne',sans-serif;font-size:13.5px;padding:12px 15px;outline:none;transition:border-color .2s;appearance:none;border-radius:0}
+.fg textarea{resize:vertical;min-height:96px}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:rgba(0,212,184,.35)}
+.fg input::placeholder,.fg textarea::placeholder{color:var(--text3)}
+.fg select option{background:var(--s1)}
+.btn-submit{width:100%;padding:15px;background:var(--grad2);color:var(--bg);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2.5px;font-weight:700;border:none;cursor:pointer;text-transform:uppercase;transition:opacity .2s,transform .15s;box-shadow:0 0 32px rgba(0,212,184,.15)}
+.btn-submit:hover{opacity:.88;transform:translateY(-1px)}
+.form-ok{display:none;text-align:center;padding:56px 20px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:2px;color:var(--cyan);line-height:2.4}
+.form-ok .ck{font-size:28px;margin-bottom:12px;display:block}
+
+/* ── FOOTER ── */
+footer{background:var(--bg);border-top:1px solid var(--border);padding:68px 52px 32px}
+.ft-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:56px;margin-bottom:56px}
+.ft-brand p{font-size:13.5px;color:var(--text3);line-height:1.75;margin-top:18px;max-width:250px}
+.ft-avail{display:inline-flex;align-items:center;gap:7px;margin-top:20px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--cyan);border:1px solid rgba(0,212,184,.15);padding:7px 14px}
+.ft-avail::before{content:'';width:5px;height:5px;background:#22c55e;border-radius:50%;animation:blink 2.5s infinite}
+.ft-col h5{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:3px;color:var(--text3);text-transform:uppercase;margin-bottom:18px}
+.ft-col ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.ft-col ul li a{font-size:13.5px;color:var(--text3);text-decoration:none;transition:color .2s}
+.ft-col ul li a:hover{color:var(--white)}
+.ft-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding-top:28px;border-top:1px solid var(--border)}
+.ft-bottom p,.ft-bottom a{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:1.5px;color:var(--text3);text-decoration:none;transition:color .2s}
+.ft-bottom a:hover{color:var(--cyan)}
+.ft-tag{color:var(--cyan)!important}
+.ft-legal{display:flex;gap:18px}
+
+/* ── STICKY CTA (mobile) ── */
+.sticky-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:490;padding:12px 20px;background:rgba(6,8,15,.95);backdrop-filter:blur(16px);border-top:1px solid var(--border);gap:10px}
+.sticky-wa{flex:1;padding:12px;background:#25D366;color:white;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;font-weight:700;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;gap:8px}
+.sticky-quote{flex:1;padding:12px;background:var(--grad2);color:var(--bg);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;font-weight:700;text-decoration:none;text-align:center}
+
+/* ── WA BUTTON ── */
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:480;width:50px;height:50px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(37,211,102,.3);transition:transform .2s,box-shadow .2s;text-decoration:none}
+.wa-float:hover{transform:scale(1.08);box-shadow:0 6px 28px rgba(37,211,102,.45)}
+.wa-float svg{width:24px;height:24px;fill:white}
+.wa-tip{position:absolute;right:62px;top:50%;transform:translateY(-50%);background:#25D366;color:white;font-family:'JetBrains Mono',monospace;font-size:10px;padding:5px 11px;white-space:nowrap;opacity:0;transition:opacity .2s;pointer-events:none;border-radius:2px}
+.wa-float:hover .wa-tip{opacity:1}
+
+/* ── AI ASSISTANT ── */
+.ai-assist{position:fixed;left:28px;bottom:28px;z-index:481;width:340px;max-width:calc(100vw - 40px);font-family:'Syne',sans-serif}
+.ai-panel{display:none;background:rgba(8,12,22,.98);border:1px solid var(--border2);box-shadow:0 18px 48px rgba(0,0,0,.35);overflow:hidden}
+.ai-panel.open{display:block}
+.ai-head{display:flex;justify-content:space-between;align-items:center;padding:15px 16px;border-bottom:1px solid var(--border);background:rgba(0,212,184,.04)}
+.ai-head strong{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.6px;color:var(--cyan);text-transform:uppercase}
+.ai-close{background:none;border:none;color:var(--text3);font-size:22px;line-height:1;cursor:pointer}
+.ai-body{padding:16px;max-height:360px;overflow:auto}
+.ai-msg{font-size:13px;line-height:1.65;color:var(--text2);margin-bottom:12px}
+.ai-msg.bot{color:var(--text)}
+.ai-options{display:flex;flex-direction:column;gap:8px;margin:12px 0}
+.ai-options button{width:100%;background:rgba(0,212,184,.055);border:1px solid rgba(0,212,184,.12);color:var(--text);padding:10px 12px;text-align:left;font-size:13px;cursor:pointer;transition:background .2s,border-color .2s}
+.ai-options button:hover{background:rgba(0,212,184,.1);border-color:rgba(0,212,184,.25)}
+.ai-lead{display:none;gap:8px;flex-direction:column;margin-top:12px}
+.ai-lead.open{display:flex}
+.ai-lead input{width:100%;background:var(--s1);border:1px solid var(--border);color:var(--white);padding:11px 12px;font-family:'Syne',sans-serif;font-size:13px}
+.ai-send{background:var(--grad2);border:none;color:var(--bg);font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;font-weight:700;padding:12px;cursor:pointer;text-transform:uppercase}
+.ai-toggle{margin-top:10px;background:var(--grad2);color:var(--bg);border:none;padding:13px 16px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;font-weight:700;box-shadow:0 0 28px rgba(0,212,184,.22);cursor:pointer;text-transform:uppercase}
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  nav{padding:0 20px;height:66px}
+  .nav-links,.nav-avail,.btn-nav{display:none}
+  .ham{display:flex}
+  section{padding:80px 20px}
+  #hero{padding:96px 20px 72px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .stat{padding:20px 10px}
+  .svc-grid{grid-template-columns:1fr}
+  .cases-grid{grid-template-columns:1fr}
+  .proc-flow{grid-template-columns:1fr;gap:28px}
+  .proc-line{display:none}
+  .why-grid{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .faq-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .f-row{grid-template-columns:1fr}
+  .ft-top{grid-template-columns:1fr 1fr}
+  .ft-bottom{flex-direction:column;text-align:center}
+  .form-box{padding:28px 20px}
+  .wa-float{display:none}
+  .ai-assist{left:20px;right:20px;bottom:78px;width:auto}
+  .sticky-cta{display:flex}
+  body{padding-bottom:70px}
+}
+@media(max-width:480px){
+  .nav-logo{gap:9px}
+  .nav-logo img{width:46px;height:46px}
+  .nav-wordmark b{font-size:15px;letter-spacing:1.2px}
+  .nav-wordmark .brand-rule{width:112px;margin:5px 0 4px}
+  .nav-wordmark small{font-size:8.8px;letter-spacing:2.8px}
+  .ft-top{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="assets/teqnovation-logo.png" alt="Teqnovation Softwares logo" width="44" height="44"/>
+    <div class="nav-wordmark"><b>TEQNOVATION</b><span class="brand-rule"></span><small>SOFTWARES</small></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#cases">Work</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-r">
+    <div class="nav-avail">AVAILABLE FOR PROJECTS</div>
+    <a href="#contact" class="btn-nav">Get a Quote</a>
+    <button class="ham" id="ham" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mob">
+  <ul>
+    <li><a href="#services" class="ml">Services</a></li>
+    <li><a href="#cases" class="ml">Work</a></li>
+    <li><a href="#process" class="ml">Process</a></li>
+    <li><a href="#why" class="ml">Why Us</a></li>
+    <li><a href="#contact" class="ml">Contact</a></li>
+  </ul>
+  <a href="#contact" class="mob-cta ml">Get a Quote →</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="h-grid"></div>
+    <div class="h-orb h-orb1"></div>
+    <div class="h-orb h-orb2"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow"><span></span>SaaS Platforms & AI Solutions<span></span></div>
+    <h1 class="hero-title">Your Business Runs.<br/><em>We Make It Run Itself.</em></h1>
+    <p class="hero-body">We build the AI systems, automation pipelines, OCR tools, and management software that eliminate the repetitive work your team shouldn't be doing — so they can focus on what actually grows your business.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-p">Book a Free Consultation →</a>
+      <a href="#cases" class="btn-s">See Our Work</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-n" data-target="50" data-suffix="+">0</span><span class="stat-l">Projects Delivered</span></div>
+      <div class="stat"><span class="stat-n" data-target="3" data-suffix="x">0</span><span class="stat-l">Avg. Efficiency Gain</span></div>
+      <div class="stat"><span class="stat-n" data-target="24" data-suffix="h">0</span><span class="stat-l">Response Time</span></div>
+      <div class="stat"><span class="stat-n" data-target="100" data-suffix="%">0</span><span class="stat-l">Client Satisfaction</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="tick-item"><span class="tick-dot">◆</span>AI AGENTS</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>OCR SYSTEMS</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>AUTOMATION</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>SEO WEBSITES</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>MANAGEMENT SYSTEMS</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>SAAS PLATFORMS</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>CHATBOTS</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>BUSINESS SOFTWARE</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>AI AGENTS</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>OCR SYSTEMS</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>AUTOMATION</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>SEO WEBSITES</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>MANAGEMENT SYSTEMS</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>SAAS PLATFORMS</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>CHATBOTS</span>
+    <span class="tick-item"><span class="tick-dot">◆</span>BUSINESS SOFTWARE</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="svc-top reveal">
+    <div><div class="sec-pre">What We Build</div><h2 class="sec-h">Four Ways We <span class="hl">Solve Problems</span></h2></div>
+    <p class="sec-p">We don't sell generic software packages. We build systems around the specific way your business actually works.</p>
+  </div>
+  <div class="svc-grid reveal">
+
+    <div class="svc">
+      <span class="svc-n">01</span>
+      <div class="svc-ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="4" y="8" width="40" height="28" rx="3"/><path d="M16 40h16M24 36v4"/><line x1="10" y1="20" x2="22" y2="20"/><line x1="10" y1="26" x2="18" y2="26"/><rect x="26" y="18" width="14" height="12" rx="1"/></svg></div>
+      <h3 class="svc-title">Web & Software Development</h3>
+      <p class="svc-desc">We design and build fast, modern websites and fully custom web applications — from marketing sites to complex operational platforms.</p>
+      <ul class="svc-list"><li>Website Development</li><li>Custom Web Applications</li><li>Management Systems (School, POS, Billing)</li></ul>
+    </div>
+
+    <div class="svc">
+      <span class="svc-n">02</span>
+      <div class="svc-ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="6" y="10" width="36" height="24" rx="3"/><path d="M14 34v4M34 34v4M10 38h28"/><line x1="14" y1="18" x2="24" y2="18"/><line x1="14" y1="23" x2="34" y2="23"/><line x1="14" y1="28" x2="28" y2="28"/><circle cx="34" cy="18" r="4"/></svg></div>
+      <h3 class="svc-title">SaaS Products</h3>
+      <p class="svc-desc">Subscription-based software platforms built for scale — ready to deploy for one business or hundreds, with multi-tenant architecture.</p>
+      <ul class="svc-list"><li>Water Billing Systems (SaaS)</li><li>WiFi Billing & Voucher Systems</li><li>POS & Invoice Systems</li><li>Subscription Business Platforms</li></ul>
+    </div>
+
+    <div class="svc">
+      <span class="svc-n">03</span>
+      <div class="svc-ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="14" r="7"/><path d="M10 38c0-7.732 6.268-14 14-14s14 6.268 14 14"/><circle cx="38" cy="12" r="4" fill="currentColor" opacity=".25"/><line x1="38" y1="16" x2="38" y2="26"/><circle cx="38" cy="28" r="3" fill="currentColor"/></svg></div>
+      <h3 class="svc-title">AI & Intelligent Systems</h3>
+      <p class="svc-desc">Custom AI agents, chatbots, and data intelligence tools that automate complex decisions and extract value from raw, unstructured data.</p>
+      <ul class="svc-list"><li>AI Agents</li><li>Chatbots (Customer Support / Sales)</li><li>AI Automation Tools</li><li>Data Extraction & OCR Systems</li></ul>
+    </div>
+
+    <div class="svc">
+      <span class="svc-n">04</span>
+      <div class="svc-ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="4" y="16" width="12" height="10" rx="2"/><rect x="18" y="26" width="12" height="10" rx="2"/><rect x="32" y="16" width="12" height="10" rx="2"/><path d="M10 16v-5M38 16v-5M24 26v-5M10 26v5M38 26v5"/><circle cx="10" cy="10" r="2" fill="currentColor"/><circle cx="38" cy="10" r="2" fill="currentColor"/><circle cx="24" cy="10" r="2" fill="currentColor"/></svg></div>
+      <h3 class="svc-title">Automation & Business Systems</h3>
+      <p class="svc-desc">We map, redesign, and automate your business workflows — eliminating manual effort, reducing errors, and connecting your existing tools.</p>
+      <ul class="svc-list"><li>Business Process Automation</li><li>Workflow Automation</li><li>Reporting & Analytics Systems</li><li>API Integrations</li></ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section id="cases">
+  <div class="cases-hd reveal">
+    <div class="sec-pre">Real Projects</div>
+    <h2 class="sec-h">Systems We've <span class="hl">Shipped</span></h2>
+    <p class="sec-p">Not mockups. Not demos. Real software running real businesses today.</p>
+  </div>
+  <div class="cases-grid">
+
+    <div class="case reveal">
+      <div class="case-diagram">
+        <div class="flow">
+          <div class="flow-node top"><span class="flow-ico">📷</span>Meter Capture</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">🔍</span>OCR Reading</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">🧮</span>Usage Calculation</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">🧾</span>Bill Generation</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">📱</span>SMS & Payment Tracking</div>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3 class="case-title">Water Billing System & OCR</h3>
+        <p class="case-problem">Built for Mutitu Water & Sanitation Co.</p>
+        <p class="case-desc">Field agents capture meter readings, the OCR engine extracts the display value, and the billing module calculates consumption, generates customer bills, sends SMS notifications, and tracks payment status from one dashboard.</p>
+        <div class="case-metrics">
+          <div class="metric"><span class="metric-n">95%</span><span class="metric-l">OCR Accuracy</span></div>
+          <div class="metric"><span class="metric-n">100%</span><span class="metric-l">Billing Records</span></div>
+          <div class="metric"><span class="metric-n">80%</span><span class="metric-l">Admin Time Saved</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case reveal">
+      <div class="case-diagram">
+        <div class="flow">
+          <div class="flow-node top"><span class="flow-ico">🏢</span>Tenant Registration</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">🏠</span>Unit Assignment</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">💰</span>Rent Tracking</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">🧾</span>Invoice & Receipt Records</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">📊</span>Owner Reports</div>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3 class="case-title">Rental Management System</h3>
+        <p class="case-problem">Built for Ruwenzori Apartments</p>
+        <p class="case-desc">A property management platform for tracking tenants, units, rent payments, arrears, receipts, and apartment-level reports from one clean dashboard. The system gives management a real-time view of occupancy, collections, and outstanding balances.</p>
+        <div class="case-metrics">
+          <div class="metric"><span class="metric-n">100%</span><span class="metric-l">Rent Visibility</span></div>
+          <div class="metric"><span class="metric-n">0</span><span class="metric-l">Manual Ledgers</span></div>
+          <div class="metric"><span class="metric-n">24/7</span><span class="metric-l">Dashboard Access</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case reveal">
+      <div class="case-diagram">
+        <div class="flow">
+          <div class="flow-node top"><span class="flow-ico">🛒</span>Sale / Order Entry</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">📦</span>Stock Deduction</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">🧾</span>Invoice Generated</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">💳</span>Payment Recorded</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">📈</span>Reports & Analytics</div>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3 class="case-title">Monaco POS & Invoice System</h3>
+        <p class="case-problem">Built for Monaco Business Centre</p>
+        <p class="case-desc">A full-featured point-of-sale and invoice management platform. Sales are logged, stock deducted automatically, invoices generated as PDFs, and daily/monthly reports produced without any manual reconciliation.</p>
+        <div class="case-metrics">
+          <div class="metric"><span class="metric-n">3x</span><span class="metric-l">Faster Billing</span></div>
+          <div class="metric"><span class="metric-n">0</span><span class="metric-l">Stock Errors</span></div>
+          <div class="metric"><span class="metric-n">100%</span><span class="metric-l">PDF Automated</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case reveal">
+      <div class="case-diagram">
+        <div class="flow">
+          <div class="flow-node top"><span class="flow-ico">💬</span>WhatsApp / Web Inquiry</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">🧠</span>AI Intent Detection</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">📚</span>Service Info Lookup</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">📅</span>Booking Capture</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">👤</span>Human Handoff</div>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3 class="case-title">AI Customer Support Chatbot</h3>
+        <p class="case-problem">Built for Urban Edge Barbershop</p>
+        <p class="case-desc">A WhatsApp and website chatbot trained on services, pricing, opening hours, and booking rules. It answers common questions instantly, captures booking intent, and hands off complex requests to the team with context.</p>
+        <div class="case-metrics">
+          <div class="metric"><span class="metric-n">80%</span><span class="metric-l">Queries Handled</span></div>
+          <div class="metric"><span class="metric-n">24/7</span><span class="metric-l">Availability</span></div>
+          <div class="metric"><span class="metric-n">60%</span><span class="metric-l">Cost Reduction</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case reveal">
+      <div class="case-diagram">
+        <div class="flow">
+          <div class="flow-node top"><span class="flow-ico">🏫</span>Student Admission</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">📅</span>Attendance Tracking</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">📝</span>Grade Management</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">💰</span>Fee Collection</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-node"><span class="flow-ico">📄</span>Report Generation</div>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3 class="case-title">School Management System</h3>
+        <p class="case-problem">Built for St. Mary's Ridge Academy</p>
+        <p class="case-desc">Five previously disconnected processes — registration, attendance, grades, fees, and reporting — consolidated into a single system. Administrators spend less time on paperwork and more time running the school.</p>
+        <div class="case-metrics">
+          <div class="metric"><span class="metric-n">500+</span><span class="metric-l">Students</span></div>
+          <div class="metric"><span class="metric-n">100%</span><span class="metric-l">Fee Tracking</span></div>
+          <div class="metric"><span class="metric-n">5x</span><span class="metric-l">Admin Speed</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="proc-hd reveal">
+    <div class="sec-pre">How We Work</div>
+    <h2 class="sec-h">From Brief to <span class="hl">Running System</span></h2>
+    <p class="sec-p" style="margin:0 auto">Every project follows this framework. No surprises, no scope creep, no missed deadlines.</p>
+  </div>
+  <div class="proc-flow reveal">
+    <div class="proc-line"></div>
+    <div class="proc-step"><div class="proc-dot"><span class="proc-num">01</span></div><h4 class="proc-title">Discovery</h4><p class="proc-desc">We understand your business, bottlenecks, and goals before writing a single line of code</p></div>
+    <div class="proc-step"><div class="proc-dot"><span class="proc-num">02</span></div><h4 class="proc-title">Strategy</h4><p class="proc-desc">Clear scope, honest timeline, flat pricing. Everything in writing before we start</p></div>
+    <div class="proc-step"><div class="proc-dot"><span class="proc-num">03</span></div><h4 class="proc-title">Build</h4><p class="proc-desc">Sprint-based development with regular demos so you always know where we are</p></div>
+    <div class="proc-step"><div class="proc-dot"><span class="proc-num">04</span></div><h4 class="proc-title">Deploy</h4><p class="proc-desc">Production launch, staff training, and full handover — you own everything</p></div>
+    <div class="proc-step"><div class="proc-dot"><span class="proc-num">05</span></div><h4 class="proc-title">Support</h4><p class="proc-desc">30 days post-launch support included. Ongoing retainers available as you scale</p></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="why-inner">
+    <div class="reveal">
+      <div class="sec-pre">Why Teqnovation</div>
+      <h2 class="sec-h">We Build It.<br/><span class="hl">You Own It. Always.</span></h2>
+      <p class="sec-p">We combine product strategy, full-stack engineering, and AI implementation to build systems that are practical, scalable, and ready for real operations.</p>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-item"><div class="why-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="why-h">Full Ownership on Delivery</div><p class="why-p">Source code, documentation, credentials — all yours on final payment. No subscriptions, no lock-in.</p></div></div>
+      <div class="why-item"><div class="why-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="why-h">Transparent, Flat Pricing</div><p class="why-p">We quote a number and we stick to it. Scope changes get a new quote first, not a surprise invoice after.</p></div></div>
+      <div class="why-item"><div class="why-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="why-h">Ships in 1–4 Weeks</div><p class="why-p">Most projects go from signed proposal to live system in under a month. We don't drag timelines.</p></div></div>
+      <div class="why-item"><div class="why-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="why-h">Real Technical Depth</div><p class="why-p">OCR pipelines, LLM agents, custom databases — we build real systems, not no-code workarounds dressed up as software.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testi">
+  <div class="testi-hd reveal">
+    <div class="sec-pre">Client Outcomes</div>
+    <h2 class="sec-h">What Clients <span class="hl">Actually Say</span></h2>
+  </div>
+  <div class="testi-grid reveal">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">"The POS and invoice system has completely transformed how we run the business centre. Billing is instant, records are clean, and we haven't had a single manual error since go-live."</p>
+      <div class="testi-divider"></div>
+      <div class="testi-author"><div class="testi-av">MC</div><div><div class="testi-name">Monaco Business Centre</div><div class="testi-role">POS & INVOICE SYSTEM CLIENT</div></div></div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">"Before this system, meter readers came back with handwritten figures that were often wrong or unreadable. Now the OCR captures readings automatically and feeds directly into billing — it's night and day."</p>
+      <div class="testi-divider"></div>
+      <div class="testi-author"><div class="testi-av">MW</div><div><div class="testi-name">Mutitu Water & Sanitation Co.</div><div class="testi-role">WATER BILLING & OCR CLIENT</div></div></div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">"They built our inventory and invoicing system in under 3 weeks. It replaced what two staff members were doing manually. The ROI was immediate."</p>
+      <div class="testi-divider"></div>
+      <div class="testi-author"><div class="testi-av">JM</div><div><div class="testi-name">James Muthoni</div><div class="testi-role">DIRECTOR · SAVANNA SUPPLIES LTD</div></div></div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">"Our website went from page 5 to page 1 on Google within 6 weeks of Teqnovation rebuilding it. Client enquiries have tripled since then."</p>
+      <div class="testi-divider"></div>
+      <div class="testi-author"><div class="testi-av">AW</div><div><div class="testi-name">Amina Wanjiku</div><div class="testi-role">FOUNDER · BLOOM EVENTS</div></div></div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">"The AI chatbot handles 80% of our bookings without us touching a phone. It knows our services, our hours, everything. Genuinely impressive work."</p>
+      <div class="testi-divider"></div>
+      <div class="testi-author"><div class="testi-av">PK</div><div><div class="testi-name">Peter Kamau</div><div class="testi-role">OWNER · URBAN EDGE BARBERSHOP</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="faq-top reveal">
+    <div>
+      <div class="sec-pre">Before You Book</div>
+      <h2 class="sec-h">Common Questions,<br/><span class="hl">Straight Answers</span></h2>
+    </div>
+    <p class="sec-p">Most clients come to us when manual work, scattered tools, or slow customer response starts costing money. These answers help you decide the next step faster.</p>
+  </div>
+  <div class="faq-grid reveal">
+    <div class="faq-item">
+      <h3>Can you build a custom SaaS platform for my business?</h3>
+      <p>Yes. We design and build SaaS platforms, dashboards, billing systems, portals, and workflow tools around your actual operations instead of forcing your team into generic software.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Can you add AI automation to an existing process?</h3>
+      <p>Yes. We can automate customer support, lead qualification, OCR/data extraction, reports, repetitive admin tasks, and integrations between the tools you already use.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How fast can a project go live?</h3>
+      <p>Small automations and focused tools can move in days. Larger SaaS or management systems usually need phased delivery, starting with a clear MVP that can be tested quickly.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What happens after I send an enquiry?</h3>
+      <p>We review your problem, ask a few qualifying questions, then recommend the best path: a simple automation, a custom web system, a SaaS build, or an AI assistant.</p>
+    </div>
+  </div>
+  <div class="faq-cta reveal">
+    <a href="#contact" class="btn-p" data-track="faq_consultation">Book a Free Consultation →</a>
+    <a href="https://wa.me/254795567736?text=Hi%20Teqnovation!%20I%27d%20like%20help%20choosing%20the%20right%20software%20or%20AI%20solution." class="btn-s" target="_blank" rel="noopener" data-track="faq_whatsapp">Ask on WhatsApp</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="contact-left reveal">
+      <div class="sec-pre">Get In Touch</div>
+      <h2 class="sec-h">Let's Talk About<br/><span class="hl">Your Project</span></h2>
+      <p class="sec-p">Tell us what problem you're trying to solve. We'll respond within 24 hours with a clear plan and honest pricing — no fluff, no sales pitch.</p>
+      <div class="c-card" style="margin-top:36px"><div class="c-ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1.18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></div><div><h4>WhatsApp / Call</h4><p><a href="https://wa.me/254795567736">0795 567 736</a></p></div></div>
+      <div class="c-card"><div class="c-ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div><h4>Email</h4><p><a href="mailto:hello@teqnovation.co.ke">hello@teqnovation.co.ke</a></p></div></div>
+    </div>
+    <div class="reveal">
+      <div class="form-box">
+        <h3>Book a Free Consultation</h3>
+        <p>No commitment. 30 minutes. We'll tell you exactly what we'd build and what it would cost.</p>
+        <div id="fWrap">
+          <div class="f-row">
+            <div class="fg"><label for="fn">Your Name *</label><input type="text" id="fn" name="name" autocomplete="name" placeholder="John Kamau" required/></div>
+            <div class="fg"><label for="fp">Phone / WhatsApp *</label><input type="tel" id="fp" name="phone" autocomplete="tel" inputmode="tel" placeholder="+254 7XX XXX XXX" required/></div>
+          </div>
+          <div class="fg"><label for="fe">Email</label><input type="email" id="fe" name="email" autocomplete="email" placeholder="john@company.com"/></div>
+          <div class="fg"><label for="fs">Service Needed *</label>
+            <select id="fs" name="service" required>
+              <option value="" disabled selected>Select a service...</option>
+              <option>AI Agent / Chatbot</option>
+              <option>OCR System</option>
+              <option>Business Automation</option>
+              <option>SEO Website</option>
+              <option>SaaS Product</option>
+              <option>Management System</option>
+              <option>Multiple Services</option>
+              <option>Not Sure — Need Advice</option>
+            </select>
+          </div>
+          <div class="fg"><label for="fm">Project Brief</label><textarea id="fm" name="message" placeholder="What problem are you trying to solve, or what system do you need built?"></textarea></div>
+          <button class="btn-submit" type="button" onclick="send()">Open WhatsApp → Book Consultation</button>
+          <noscript><p style="margin-top:14px;color:var(--text2)">JavaScript is required for the quick form. You can still contact us directly on WhatsApp: <a href="https://wa.me/254795567736">0795 567 736</a>.</p></noscript>
+        </div>
+        <div class="form-ok" id="fOk" aria-live="polite"><span class="ck">✓</span>WHATSAPP MESSAGE READY<br/>Send the message in WhatsApp and we'll respond within 24 hours.<br/>Direct line: 0795 567 736</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div class="ft-brand">
+      <div style="display:flex;align-items:center;gap:10px">
+        <img src="assets/teqnovation-logo.png" style="width:40px;height:40px;object-fit:contain;filter:drop-shadow(0 0 8px rgba(0,212,184,.18));opacity:.95" alt="Teqnovation Softwares logo"/>
+        <div class="nav-wordmark"><b style="font-size:16px">TEQNOVATION</b><span class="brand-rule" style="width:124px;margin:6px 0 5px"></span><small style="font-size:9.5px;letter-spacing:3.5px;color:#9fc7d7">SOFTWARES</small></div>
+      </div>
+      <p>We build AI systems, automation tools, and business software that make operations smarter — for companies that can't afford to keep doing things manually.</p>
+      <div class="ft-avail">AVAILABLE FOR NEW PROJECTS</div>
+    </div>
+    <div class="ft-col"><h5>Services</h5><ul><li><a href="#services">Web & Software Dev</a></li><li><a href="#services">SaaS Products</a></li><li><a href="#services">AI & Intelligent Systems</a></li><li><a href="#services">Automation & Systems</a></li></ul></div>
+    <div class="ft-col"><h5>Company</h5><ul><li><a href="#cases">Our Work</a></li><li><a href="#process">Process</a></li><li><a href="#why">Why Us</a></li><li><a href="#testi">Clients</a></li></ul></div>
+    <div class="ft-col"><h5>Contact</h5><ul><li><a href="https://wa.me/254795567736">WhatsApp Us</a></li><li><a href="mailto:hello@teqnovation.co.ke">Email Us</a></li></ul></div>
+  </div>
+  <div class="ft-bottom">
+    <p>© 2026 Teqnovation Softwares. All rights reserved.</p>
+    <p class="ft-tag">ROOTED IN ALGORITHMS. BRANCHING INTO THE FUTURE.</p>
+    <div class="ft-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></div>
+  </div>
+</footer>
+
+<!-- WA FLOAT -->
+<a href="https://wa.me/254795567736?text=Hi%20Teqnovation!%20I%27d%20like%20to%20discuss%20a%20project." class="wa-float" target="_blank" rel="noopener">
+  <span class="wa-tip">Chat on WhatsApp</span>
+  <svg viewBox="0 0 32 32"><path d="M16 .5C7.4.5.5 7.4.5 16c0 2.7.7 5.3 2 7.6L.5 31.5l8.2-2c2.2 1.2 4.7 1.9 7.3 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.5 16 .5zm8.1 21.5c-.3.9-1.8 1.7-2.5 1.8-.6.1-1.4.1-2.3-.2-.5-.2-1.2-.4-2-.8-3.6-1.5-5.9-5.1-6.1-5.4-.2-.2-1.5-2-1.5-3.8 0-1.8.9-2.7 1.3-3 .3-.3.7-.4 1-.4h.7c.3 0 .5.1.7.5l1 2.4c.1.2.1.5 0 .7l-.5.8-.4.5c.3.5 1.2 1.9 2.4 2.7 1.5 1.1 2.8 1.4 3.2 1.6.1 0 .2.1.3 0l1.3-1.5c.2-.2.4-.3.7-.2l2.3 1.1c.3.1.5.3.5.6v1.9z"/></svg>
+</a>
+
+<!-- AI LEAD ASSISTANT -->
+<div class="ai-assist" id="aiAssist">
+  <div class="ai-panel" id="aiPanel">
+    <div class="ai-head">
+      <strong>Teqnovation Assistant</strong>
+      <button class="ai-close" type="button" onclick="toggleAssistant(false)" aria-label="Close assistant">×</button>
+    </div>
+    <div class="ai-body">
+      <p class="ai-msg bot">Hi. I can help you choose the right SaaS, AI, or automation path before you book.</p>
+      <p class="ai-msg">What do you want to improve first?</p>
+      <div class="ai-options" id="aiOptions">
+        <button type="button" onclick="chooseAssistant('SaaS platform')">Build a SaaS platform</button>
+        <button type="button" onclick="chooseAssistant('AI chatbot or support automation')">Automate customer support with AI</button>
+        <button type="button" onclick="chooseAssistant('Business process automation')">Automate internal business work</button>
+        <button type="button" onclick="chooseAssistant('Website or software development')">Build a website or custom system</button>
+      </div>
+      <div class="ai-lead" id="aiLead">
+        <p class="ai-msg bot" id="aiLeadPrompt">Great. Share your details and I’ll prepare a WhatsApp message with context.</p>
+        <input id="aiName" type="text" placeholder="Your name" autocomplete="name"/>
+        <input id="aiPhone" type="tel" placeholder="Phone / WhatsApp" autocomplete="tel" inputmode="tel"/>
+        <input id="aiTimeline" type="text" placeholder="Timeline, e.g. this month / 2 weeks / not sure"/>
+        <button class="ai-send" type="button" onclick="sendAssistantLead()">Send Qualified Lead</button>
+      </div>
+    </div>
+  </div>
+  <button class="ai-toggle" type="button" onclick="toggleAssistant()">Need Help Choosing?</button>
+</div>
+
+<!-- STICKY CTA (mobile only) -->
+<div class="sticky-cta">
+  <a href="https://wa.me/254795567736" class="sticky-wa" target="_blank" rel="noopener">
+    <svg width="16" height="16" viewBox="0 0 32 32" fill="white"><path d="M16 .5C7.4.5.5 7.4.5 16c0 2.7.7 5.3 2 7.6L.5 31.5l8.2-2c2.2 1.2 4.7 1.9 7.3 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.5 16 .5zm8.1 21.5c-.3.9-1.8 1.7-2.5 1.8-.6.1-1.4.1-2.3-.2-.5-.2-1.2-.4-2-.8-3.6-1.5-5.9-5.1-6.1-5.4-.2-.2-1.5-2-1.5-3.8 0-1.8.9-2.7 1.3-3 .3-.3.7-.4 1-.4h.7c.3 0 .5.1.7.5l1 2.4c.1.2.1.5 0 .7l-.5.8-.4.5c.3.5 1.2 1.9 2.4 2.7 1.5 1.1 2.8 1.4 3.2 1.6.1 0 .2.1.3 0l1.3-1.5c.2-.2.4-.3.7-.2l2.3 1.1c.3.1.5.3.5.6v1.9z"/></svg>
+    WhatsApp
+  </a>
+  <a href="#contact" class="sticky-quote">Book Consultation</a>
+</div>
+
+<script>
+const SITE_CONFIG={
+  leadEndpoint:'',
+  calendarUrl:'',
+  whatsappNumber:'254795567736'
+};
+
+function trackEvent(name,detail={}){
+  if(window.gtag) window.gtag('event',name,detail);
+  if(window.plausible) window.plausible(name,{props:detail});
+  try{
+    const events=JSON.parse(localStorage.getItem('teqnovation_events')||'[]');
+    events.push({name,detail,time:new Date().toISOString()});
+    localStorage.setItem('teqnovation_events',JSON.stringify(events.slice(-50)));
+  }catch(err){}
+}
+
+function saveLead(lead){
+  try{
+    const leads=JSON.parse(localStorage.getItem('teqnovation_leads')||'[]');
+    leads.push({...lead,time:new Date().toISOString()});
+    localStorage.setItem('teqnovation_leads',JSON.stringify(leads.slice(-20)));
+  }catch(err){}
+  if(SITE_CONFIG.leadEndpoint){
+    fetch(SITE_CONFIG.leadEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(lead)}).catch(()=>{});
+  }
+}
+
+function openWhatsApp(message,eventName='whatsapp_opened'){
+  trackEvent(eventName,{source:'website'});
+  const url=`https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+  const opened=window.open(url,'_blank','noopener');
+  if(!opened) location.href=url;
+}
+
+document.addEventListener('click',e=>{
+  const target=e.target.closest('a,button');
+  if(!target) return;
+  const label=target.dataset.track||target.textContent.trim().slice(0,60)||target.href||'click';
+  trackEvent('cta_click',{label,href:target.getAttribute('href')||'',section:target.closest('section')?.id||'global'});
+});
+
+// Hamburger
+const ham=document.getElementById('ham'),mob=document.getElementById('mob');
+ham.addEventListener('click',()=>{ham.classList.toggle('open');mob.classList.toggle('open');document.body.style.overflow=mob.classList.contains('open')?'hidden':''});
+document.querySelectorAll('.ml').forEach(l=>l.addEventListener('click',()=>{ham.classList.remove('open');mob.classList.remove('open');document.body.style.overflow=''}));
+
+// Nav scroll effect
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled',scrollY>40));
+
+// Scroll reveal
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('on'),60)}),{threshold:.08})
+  .observe||null;
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('on'),60)}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+
+// Counters
+const co=new IntersectionObserver(es=>{
+  es.forEach(e=>{
+    if(!e.isIntersecting)return;
+    const el=e.target,target=+el.dataset.target,suf=el.dataset.suffix||'';
+    let cur=0;const step=target/55;
+    const t=setInterval(()=>{cur=Math.min(cur+step,target);el.textContent=Math.round(cur)+suf;if(cur>=target){clearInterval(t);el.textContent=target+suf}},28);
+    co.unobserve(el);
+  })
+},{threshold:.5});
+document.querySelectorAll('.stat-n[data-target]').forEach(c=>co.observe(c));
+
+// Form
+async function send(){
+  const n=document.getElementById('fn').value.trim();
+  const p=document.getElementById('fp').value.trim();
+  const s=document.getElementById('fs').value;
+  const e=document.getElementById('fe').value.trim();
+  const m=document.getElementById('fm').value.trim();
+  if(!n||!p||!s){alert('Please fill in your name, phone number, and select a service.');return;}
+  const lead={source:'main_form',name:n,phone:p,email:e,service:s,message:m};
+  saveLead(lead);
+  trackEvent('lead_started',{source:'main_form',service:s});
+  const details=[`Hi Teqnovation! My name is ${n}.`,`Interested in: ${s}.`,`My number: ${p}.`,e?`Email: ${e}.`:'',m].filter(Boolean).join(' ');
+  openWhatsApp(details,'main_form_whatsapp');
+  document.getElementById('fWrap').style.display='none';
+  document.getElementById('fOk').style.display='block';
+}
+
+let assistantChoice='';
+function toggleAssistant(force){
+  const panel=document.getElementById('aiPanel');
+  const open=typeof force==='boolean'?force:!panel.classList.contains('open');
+  panel.classList.toggle('open',open);
+  trackEvent(open?'assistant_opened':'assistant_closed',{source:'assistant'});
+}
+
+function chooseAssistant(choice){
+  assistantChoice=choice;
+  document.getElementById('aiLeadPrompt').textContent=`Great. For ${choice.toLowerCase()}, share your details and timeline so we can respond with the right next step.`;
+  document.getElementById('aiLead').classList.add('open');
+  trackEvent('assistant_choice',{choice});
+}
+
+function sendAssistantLead(){
+  const name=document.getElementById('aiName').value.trim();
+  const phone=document.getElementById('aiPhone').value.trim();
+  const timeline=document.getElementById('aiTimeline').value.trim();
+  if(!assistantChoice){alert('Please choose what you want to improve first.');return;}
+  if(!name||!phone){alert('Please add your name and WhatsApp number.');return;}
+  const lead={source:'assistant',name,phone,service:assistantChoice,timeline};
+  saveLead(lead);
+  trackEvent('lead_started',{source:'assistant',service:assistantChoice});
+  openWhatsApp([`Hi Teqnovation! My name is ${name}.`,`I need help with: ${assistantChoice}.`,`My WhatsApp number: ${phone}.`,timeline?`Timeline: ${timeline}.`:'',`Please advise on the best next step.`].filter(Boolean).join(' '),'assistant_whatsapp');
+}
+</script>
+</body>
+</html>
